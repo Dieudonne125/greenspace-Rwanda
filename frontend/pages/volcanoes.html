@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore Volcanoes National Park, Rwanda's mountain gorilla and volcanic landscape destination.">
+
+    <title>Volcanoes National Park | GreenSpace Rwanda</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/park-details.css">
+
+
+    <style>
+        .volcanoes-media {
+            padding: 90px 0;
+            background: #f6f8f3;
+        }
+
+        .volcanoes-media-grid {
+            display: grid;
+            grid-template-columns: repeat(12, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 30px;
+        }
+
+        .volcanoes-media-card {
+            position: relative;
+            overflow: hidden;
+            margin: 0;
+            min-height: 280px;
+            border-radius: 18px;
+            background: #dfe7dc;
+            box-shadow: 0 12px 30px rgba(20, 60, 35, 0.08);
+        }
+
+        .volcanoes-media-card.large {
+            grid-column: span 7;
+            min-height: 380px;
+        }
+
+        .volcanoes-media-card.small {
+            grid-column: span 5;
+        }
+
+        .volcanoes-media-card img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            min-height: 280px;
+            object-fit: cover;
+        }
+
+        .volcanoes-media-card figcaption {
+            position: absolute;
+            left: 16px;
+            right: 16px;
+            bottom: 16px;
+            padding: 13px 15px;
+            border-radius: 12px;
+            color: #ffffff;
+            background: rgba(10, 35, 22, 0.72);
+            backdrop-filter: blur(6px);
+        }
+
+        .volcanoes-media-card figcaption strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .volcanoes-media-card figcaption span {
+            font-size: 0.75rem;
+            opacity: 0.9;
+        }
+
+        .experience-image {
+            width: 100%;
+            margin-bottom: 18px;
+            overflow: hidden;
+            border-radius: 14px;
+            background: #eef4ef;
+        }
+
+        .experience-image img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            transition: transform 0.45s ease;
+        }
+
+        .experience-card:hover .experience-image img {
+            transform: scale(1.03);
+        }
+
+        @media (max-width: 800px) {
+            .volcanoes-media-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .volcanoes-media-card.large,
+            .volcanoes-media-card.small {
+                grid-column: auto;
+                min-height: 300px;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!--
+         NAVIGATION
+     -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+
+            <a href="../index.html" class="logo">
+
+                <span class="logo-icon">
+                    🌱
+                </span>
+
+                <span class="logo-text">
+                    GreenSpace
+                </span>
+
+                <span class="logo-country">
+                    Rwanda
+                </span>
+
+            </a>
+
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="../index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../index.html#explore">
+                        Explore
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../index.html#parks" class="active">
+                        Parks
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../index.html#conservation">
+                        Conservation
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../index.html#about">
+                        About
+                    </a>
+                </li>
+
+            </ul>
+
+
+
+            <a href="../index.html#booking" class="nav-button">
+                Book an Eco-Tour
+            </a>
+
+
+
+            <button class="menu-button" aria-label="Open navigation menu">
+                ☰
+            </button>
+
+
+        </nav>
+
+    </header>
+
+
+
+    <!--
+         MAIN CONTENT
+     -->
+
+    <main>
+
+
+        <!--
+             HERO
+         -->
+
+        <section class="park-hero volcanoes-hero">
+
+            <div class="park-hero-overlay"></div>
+
+
+            <div class="park-hero-content">
+
+
+                <a href="../index.html#parks" class="back-link">
+                    ← Back to destinations
+                </a>
+
+
+                <p class="park-hero-label">
+                    MOUNTAINS • NORTHERN RWANDA
+                </p>
+
+
+                <h1>
+                    Volcanoes
+                    <span>National Park</span>
+                </h1>
+
+
+                <p class="park-hero-description">
+
+                    Enter the volcanic mountains of northern
+                    Rwanda and discover mountain gorillas,
+                    golden monkeys, forests and spectacular
+                    hiking landscapes.
+
+                </p>
+
+
+                <div class="park-hero-actions">
+
+
+                    <a href="../index.html#booking" class="primary-button">
+                        Plan Your Visit
+                    </a>
+
+
+                    <a href="#overview" class="secondary-button">
+                        Discover Volcanoes
+                    </a>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             QUICK FACTS
+         -->
+
+        <section class="park-facts">
+
+            <div class="section-container">
+
+                <div class="facts-grid">
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🦍
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Gorillas
+                            </strong>
+
+                            <p>
+                                Mountain gorilla habitat
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🐒
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Golden Monkeys
+                            </strong>
+
+                            <p>
+                                Rare primate experience
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            ⛰️
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Volcanoes
+                            </strong>
+
+                            <p>
+                                The Virunga Massif
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🥾
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Hiking
+                            </strong>
+
+                            <p>
+                                Mountain and forest trails
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             OVERVIEW
+         -->
+
+        <section class="park-overview" id="overview">
+
+            <div class="section-container overview-grid">
+
+
+                <div class="overview-text">
+
+
+                    <p class="section-label">
+                        ABOUT THE DESTINATION
+                    </p>
+
+
+                    <h2>
+                        Where mountains meet
+                        <span>the rainforest.</span>
+                    </h2>
+
+
+                    <p>
+
+                        Volcanoes National Park lies in
+                        northwestern Rwanda and protects the
+                        Rwandan slopes of the Virunga volcanic
+                        mountain range.
+
+                    </p>
+
+
+                    <p>
+
+                        The park is home to endangered mountain
+                        gorillas and golden monkeys, while its
+                        montane ecosystems include rainforest,
+                        bamboo forest, grassland, swamp and
+                        heath.
+
+                    </p>
+
+
+                    <a href="../index.html#booking" class="text-button">
+                        Plan your adventure →
+                    </a>
+
+
+                </div>
+
+
+
+                <div class="overview-highlight">
+
+
+                    <div class="highlight-number">
+                        01
+                    </div>
+
+
+                    <h3>
+                        Meet Rwanda's
+                        mountain giants.
+                    </h3>
+
+
+                    <p>
+
+                        Discover an extraordinary landscape
+                        where volcanic mountains rise above
+                        the surrounding countryside.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             REAL VOLCANOES MEDIA
+        -->
+
+        <section class="volcanoes-media">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="section-label">
+                            SEE VOLCANOES
+                        </p>
+
+                        <h2>
+                            Experience the
+                            <span>Virunga landscape.</span>
+                        </h2>
+
+                        <p class="section-intro">
+                            Explore real photographs from Volcanoes National Park
+                            and its mountain and wildlife experiences.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="volcanoes-media-grid">
+
+                    <figure class="volcanoes-media-card large">
+                        <img
+                            src="../volcano national park overview.jpg"
+                            alt="Volcanoes National Park mountain landscape in Rwanda"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            <strong>Volcanoes National Park</strong>
+                            <span>Mountain landscape</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="volcanoes-media-card small">
+                        <img
+                            src="../volcano gollira.jpg"
+                            alt="Mountain gorilla in Volcanoes National Park"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            <strong>Mountain Gorilla</strong>
+                            <span>Gorilla experience</span>
+                        </figcaption>
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--
+             EXPERIENCES
+-->
+
+        <section class="experiences">
+
+
+            <div class="section-container">
+
+
+                <div class="section-heading">
+
+
+                    <div>
+
+                        <p class="section-label">
+                            THINGS TO DO
+                        </p>
+
+
+                        <h2>
+                            Experiences in
+                            <span>Volcanoes.</span>
+                        </h2>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="experience-grid">
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+                            <img
+                                src="../volcano gollira.jpg"
+                                alt="Gorilla tracking experience in Volcanoes National Park"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <h3>Gorilla Tracking</h3>
+
+                        <p>
+                            Experience one of Rwanda's most
+                            remarkable wildlife encounters
+                            with expert guides.
+                        </p>
+
+                    </article>
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+                            <img
+                                src="../golden-monkey-tracking.jpg"
+                                alt="Golden monkey tracking experience in Volcanoes National Park"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <h3>Golden Monkey Tracking</h3>
+
+                        <p>
+                            Explore the forest in search of
+                            the rare and fascinating golden
+                            monkey.
+                        </p>
+
+                    </article>
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+                            <img
+                                src="../volcano mountain hiking.jpg"
+                                alt="Mountain hiking experience in Volcanoes National Park"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <h3>Mountain Hiking</h3>
+
+                        <p>
+                            Explore volcanic landscapes,
+                            forests and mountain trails.
+                        </p>
+
+                    </article>
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+                            <img
+                                src="../forest exploration volcano.jpg"
+                                alt="Forest exploration experience in Volcanoes National Park"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <h3>Forest Exploration</h3>
+
+                        <p>
+                            Discover the diverse montane
+                            ecosystems protected by the park.
+                        </p>
+
+                    </article>
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+                            <img
+                                src="../volcano crater lake exeprince.jpg"
+                                alt="Crater lake experience in the Volcanoes region of Rwanda"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <h3>Crater Lake Experience</h3>
+
+                        <p>
+                            Discover volcanic landscapes and
+                            the unique highland environment.
+                        </p>
+
+                    </article>
+
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+                            <img
+                                src="../golden money.jpg"
+                                alt="Golden monkey in the Volcanoes region of Rwanda"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <h3>Golden Monkey Wildlife</h3>
+
+                        <p>
+                            Learn more about the remarkable
+                            primates found in the Virunga landscape.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             RESPONSIBLE TOURISM
+         -->
+
+        <section class="responsible-tourism">
+
+
+            <div class="section-container">
+
+
+                <div class="responsible-content">
+
+
+                    <p class="section-label">
+                        TRAVEL RESPONSIBLY
+                    </p>
+
+
+                    <h2>
+                        Respect wildlife.
+                        <span>Protect habitat.</span>
+                    </h2>
+
+
+                    <p>
+
+                        Wildlife tourism can contribute to
+                        conservation when visitors follow
+                        park guidelines and respect animals,
+                        communities and their habitats.
+
+                    </p>
+
+
+                    <div class="responsible-list">
+
+
+                        <div>
+                            ✓ Follow ranger instructions
+                        </div>
+
+
+                        <div>
+                            ✓ Keep a safe distance from wildlife
+                        </div>
+
+
+                        <div>
+                            ✓ Never leave waste behind
+                        </div>
+
+
+                        <div>
+                            ✓ Respect the forest
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             CTA
+         -->
+
+        <section class="park-cta">
+
+
+            <div class="section-container">
+
+
+                <p class="section-label">
+                    YOUR NEXT ADVENTURE
+                </p>
+
+
+                <h2>
+                    Ready to explore
+                    <span>Volcanoes?</span>
+                </h2>
+
+
+                <p>
+
+                    Discover the mountains, forests and
+                    extraordinary wildlife of northern Rwanda.
+
+                </p>
+
+
+                <a href="../index.html#booking" class="primary-button">
+                    Plan Your Adventure
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!--
+         FOOTER
+    -->
+
+    <footer class="site-footer">
+
+
+        <div class="section-container">
+
+
+            <div class="footer-bottom">
+
+
+                <p>
+                    © 2026 GreenSpace Rwanda.
+                    All rights reserved.
+                </p>
+
+
+                <p>
+                    Built with 🌱 for Rwanda's natural heritage.
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </footer>
+
+
+
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>

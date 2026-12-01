@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="GreenSpace Rwanda administration dashboard.">
+
+    <title>
+        GreenSpace Rwanda | Admin Dashboard
+    </title>
+
+    <link rel="stylesheet" href="admin.css">
+
+</head>
+
+
+<body>
+
+
+    <div class="admin-layout">
+
+
+        <!-- SIDEBAR-->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+
+                <a href="../index.html" class="admin-logo">
+
+                    <span class="logo-icon">
+                        🌱
+                    </span>
+
+                    <span>
+                        GreenSpace
+                    </span>
+
+                </a>
+
+                <p>
+                    Rwanda
+                </p>
+
+            </div>
+
+
+            <nav class="sidebar-nav">
+
+                <a href="#dashboard" class="sidebar-link active">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="#bookings" class="sidebar-link">
+                    <span>📋</span>
+                    Bookings
+                </a>
+
+                <a href="#destinations" class="sidebar-link">
+                    <span>🌿</span>
+                    Destinations
+                </a>
+
+                <a href="#experiences" class="sidebar-link">
+                    <span>🎟️</span>
+                    Experiences
+                </a>
+
+            </nav>
+
+
+            <div class="sidebar-footer">
+
+                <a href="../index.html">
+                    ← Back to website
+                </a>
+
+            </div>
+
+        </aside>
+
+<!-----MAIN-->
+
+
+
+        <main class="admin-main">
+
+
+            <header class="topbar">
+
+                <div>
+
+                    <p class="topbar-label">
+                        ADMINISTRATION
+                    </p>
+
+                    <h1>
+                        Dashboard
+                    </h1>
+
+                </div>
+
+
+                <div class="admin-user">
+
+                    <div class="user-avatar">
+                        A
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Administrator
+                        </strong>
+
+                        <span>
+                            GreenSpace Rwanda
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+           <!---STATISTICS-->
+
+            <section class="dashboard-section" id="dashboard">
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            📋
+                        </div>
+
+                        <div>
+
+                            <span class="stat-label">
+                                Total Bookings
+                            </span>
+
+                            <strong id="total-bookings" class="stat-number">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon pending">
+                            ⏳
+                        </div>
+
+                        <div>
+
+                            <span class="stat-label">
+                                Pending
+                            </span>
+
+                            <strong id="pending-bookings" class="stat-number">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon confirmed">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <span class="stat-label">
+                                Confirmed
+                            </span>
+
+                            <strong id="confirmed-bookings" class="stat-number">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon visitors">
+                            👥
+                        </div>
+
+                        <div>
+
+                            <span class="stat-label">
+                                Visitors
+                            </span>
+
+                            <strong id="total-visitors" class="stat-number">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+              <!---BOOKINGS--->
+
+
+                <section class="bookings-panel" id="bookings">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <p class="panel-label">
+                                ECO-TOUR REQUESTS
+                            </p>
+
+                            <h2>
+                                Recent bookings
+                            </h2>
+
+                        </div>
+
+
+                        <button type="button" id="refresh-bookings" class="refresh-button">
+                            ↻ Refresh
+                        </button>
+
+                    </div>
+
+
+                    <div class="booking-filters">
+
+                        <div class="search-box">
+
+                            <input type="search" id="booking-search" placeholder="Search visitor or email...">
+
+                        </div>
+
+
+                        <select id="destination-filter" title="Filter by destination">
+
+                            <option value="all">
+                                All destinations
+                            </option>
+
+                            <option value="nyungwe">
+                                Nyungwe
+                            </option>
+
+                            <option value="akagera">
+                                Akagera
+                            </option>
+
+                            <option value="volcanoes">
+                                Volcanoes
+                            </option>
+
+                        </select>
+
+
+                        <select id="status-filter" title="Filter by status">
+
+                            <option value="all">
+                                All statuses
+                            </option>
+
+                            <option value="pending">
+                                Pending
+                            </option>
+
+                            <option value="confirmed">
+                                Confirmed
+                            </option>
+
+                            <option value="cancelled">
+                                Cancelled
+                            </option>
+
+                        </select>
+
+
+                        <button type="button" id="clear-filters" class="clear-filters">
+                            Clear
+                        </button>
+
+                    </div>
+
+
+                    <div id="booking-status" class="booking-status">
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>ID</th>
+                                    <th>Visitor</th>
+                                    <th>Destination</th>
+                                    <th>Experience</th>
+                                    <th>Date</th>
+                                    <th>Visitors</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody id="bookings-table-body">
+
+                                <tr>
+
+                                    <td colspan="8" class="loading-cell">
+                                        Loading bookings...
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <div id="empty-state" class="empty-state hidden">
+
+                        <div class="empty-icon">
+                            📭
+                        </div>
+
+                        <h3>
+                            No bookings found
+                        </h3>
+
+                        <p>
+                            Try changing your search or filters.
+                        </p>
+
+                    </div>
+
+                </section>
+
+<!--DESTINATION MANAGER-->
+
+
+
+                <section class="manager-panel" id="destinations">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <p class="panel-label">
+                                CONTENT MANAGEMENT
+                            </p>
+
+                            <h2>
+                                Destinations
+                            </h2>
+
+                        </div>
+
+
+                        <button type="button" class="primary-admin-button" id="add-destination-button">
+                            + Add Destination
+                        </button>
+
+                    </div>
+
+
+                    <div id="destination-message" class="manager-message">
+                    </div>
+
+
+                    <div id="destinations-list" class="management-grid">
+                    </div>
+
+                </section>
+
+
+
+                <!--
+                     EXPERIENCES MANAGER
+                 -->
+
+                <section class="manager-panel" id="experiences">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <p class="panel-label">
+                                CONTENT MANAGEMENT
+                            </p>
+
+                            <h2>
+                                Experiences
+                            </h2>
+
+                        </div>
+
+
+                        <button type="button" class="primary-admin-button" id="add-experience-button">
+                            + Add Experience
+                        </button>
+
+                    </div>
+
+
+                    <div id="experience-message" class="manager-message">
+                    </div>
+
+
+                    <div id="experiences-list" class="management-grid">
+                    </div>
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+
+    <!--
+         BOOKING DETAILS MODAL
+     -->
+
+    <div class="booking-modal hidden" id="booking-modal">
+
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+
+
+        <div class="booking-modal-card">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <p class="panel-label">
+                        BOOKING DETAILS
+                    </p>
+
+                    <h2>
+                        Booking
+                    </h2>
+
+                </div>
+
+
+                <button type="button" class="modal-close" id="modal-close">
+                    ×
+                </button>
+
+            </div>
+
+
+            <div id="booking-details" class="modal-content">
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!--
+         DESTINATION MODAL
+   -->
+
+    <div class="management-modal hidden" id="destination-modal">
+
+        <div class="management-backdrop" data-close-destination></div>
+
+
+        <div class="management-card">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <p class="panel-label">
+                        DESTINATION
+                    </p>
+
+                    <h2 id="destination-modal-title">
+                        Add Destination
+                    </h2>
+
+                </div>
+
+
+                <button type="button" class="modal-close" data-close-destination>
+                    ×
+                </button>
+
+            </div>
+
+
+            <form id="destination-form" class="management-form">
+
+                <input type="hidden" id="destination-id">
+
+
+                <div class="form-grid">
+
+                    <div>
+
+                        <label for="destination-name">
+                            Name
+                        </label>
+
+                        <input type="text" id="destination-name" required>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="destination-slug">
+                            Slug
+                        </label>
+
+                        <input type="text" id="destination-slug" placeholder="nyungwe" required>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="destination-region">
+                            Region
+                        </label>
+
+                        <input type="text" id="destination-region" required>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="destination-type">
+                            Type
+                        </label>
+
+                        <input type="text" id="destination-type" placeholder="Rainforest" required>
+
+                    </div>
+
+
+                    <div class="form-full">
+
+                        <label for="destination-short">
+                            Short Description
+                        </label>
+
+                        <textarea id="destination-short" rows="3"></textarea>
+
+                    </div>
+
+
+                    <div class="form-full">
+
+                        <label for="destination-full">
+                            Full Description
+                        </label>
+
+                        <textarea id="destination-full" rows="5"></textarea>
+
+                    </div>
+
+
+                    <div class="form-full">
+
+                        <label for="destination-image">
+                            Hero Image URL
+                        </label>
+
+                        <input type="url" id="destination-image" placeholder="https://...">
+
+                    </div>
+
+                </div>
+
+
+                <div class="modal-actions">
+
+                    <button type="button" class="secondary-admin-button" data-close-destination>
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="primary-admin-button">
+                        Save Destination
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!----
+         EXPERIENCE MODAL
+     -->
+
+    <div class="management-modal hidden" id="experience-modal">
+
+        <div class="management-backdrop" data-close-experience></div>
+
+
+        <div class="management-card">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <p class="panel-label">
+                        EXPERIENCE
+                    </p>
+
+                    <h2 id="experience-modal-title">
+                        Add Experience
+                    </h2>
+
+                </div>
+
+
+                <button type="button" class="modal-close" data-close-experience>
+                    ×
+                </button>
+
+            </div>
+
+
+            <form id="experience-form" class="management-form">
+
+                <input type="hidden" id="experience-id">
+
+
+                <div class="form-grid">
+
+                    <div>
+
+                        <label for="experience-park">
+                            Destination
+                        </label>
+
+                        <select id="experience-park" required>
+                        </select>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="experience-name">
+                            Name
+                        </label>
+
+                        <input type="text" id="experience-name" required>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="experience-slug">
+                            Slug
+                        </label>
+
+                        <input type="text" id="experience-slug" required>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="experience-icon">
+                            Icon
+                        </label>
+
+                        <input type="text" id="experience-icon" placeholder="🌿" maxlength="20">
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="experience-price">
+                            Price
+                        </label>
+
+                        <input type="number" id="experience-price" min="0" step="0.01">
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="experience-currency">
+                            Currency
+                        </label>
+
+                        <select id="experience-currency">
+
+                            <option value="USD">
+                                USD
+                            </option>
+
+                            <option value="RWF">
+                                RWF
+                            </option>
+
+                            <option value="EUR">
+                                EUR
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="experience-duration">
+                            Duration
+                        </label>
+
+                        <input type="text" id="experience-duration" placeholder="4 hours">
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="experience-capacity">
+                            Maximum Visitors
+                        </label>
+
+                        <input type="number" id="experience-capacity" min="1">
+
+                    </div>
+
+
+                    <div class="form-full">
+
+                        <label for="experience-short">
+                            Short Description
+                        </label>
+
+                        <textarea id="experience-short" rows="3"></textarea>
+
+                    </div>
+
+
+                    <div class="form-full">
+
+                        <label for="experience-full">
+                            Full Description
+                        </label>
+
+                        <textarea id="experience-full" rows="5"></textarea>
+
+                    </div>
+
+
+                    <div class="form-full">
+
+                        <label for="experience-image">
+                            Image URL
+                        </label>
+
+                        <input type="url" id="experience-image" placeholder="https://...">
+
+                    </div>
+
+
+                    <div class="form-full checkbox-row">
+
+                        <input type="checkbox" id="experience-active" checked>
+
+                        <label for="experience-active">
+                            Experience is active
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="modal-actions">
+
+                    <button type="button" class="secondary-admin-button" data-close-experience>
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="primary-admin-button">
+                        Save Experience
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

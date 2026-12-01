@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="GreenSpace Rwanda - Discover Rwanda's national parks, wildlife, green spaces and eco-tourism experiences.">
+
+    <title>GreenSpace Rwanda | Discover. Experience. Conserve.</title>
+
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+
+    <!-- GreenSpace Rwanda CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!--  NAVIGATION        -->
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">GreenSpace</span>
+                <span class="logo-country">Rwanda</span>
+            </a>
+
+            <!-- Navigation links -->
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html" class="active">Home</a>
+                </li>
+
+                <li>
+                    <a href="#explore">Explore</a>
+                </li>
+
+                <li>
+                    <a href="#parks">Parks</a>
+                </li>
+
+                <li>
+                    <a href="#conservation">Conservation</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+            </ul>
+
+            <!-- Call to action -->
+            <a href="#booking" class="nav-button">
+                Book an Eco-Tour
+            </a>
+
+            <!-- Mobile menu button -->
+            <button class="menu-button" aria-label="Open navigation menu">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!----------MAIN CONTENT------->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    EXPLORE THE LAND OF A THOUSAND HILLS
+                </p>
+
+                <h1>
+                    Discover Rwanda's
+                    <span>Wild Beauty</span>
+                </h1>
+
+                <p class="hero-description">
+                    Explore national parks, discover incredible wildlife,
+                    experience green spaces and travel responsibly through
+                    Rwanda's natural treasures.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#parks" class="primary-button">
+                        Explore Rwanda
+                    </a>
+
+                    <a href="#map" class="secondary-button">
+                        View Map
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <span>↓</span>
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION       -->
+
+
+        <section class="intro" id="explore">
+
+            <div class="section-container">
+
+                <p class="section-label">
+                    DISCOVER RWANDA
+                </p>
+
+                <h2>
+                    Nature is waiting
+                    <span>to be explored.</span>
+                </h2>
+
+                <p class="section-description">
+                    From ancient rainforests to open savannahs and
+                    vibrant urban green spaces, Rwanda offers unique
+                    experiences for every nature lover.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PARKS -->
+        <!--FEATURED DESTINATIONS-->
+        <section class="parks-section" id="parks">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="section-label">
+                            FEATURED DESTINATIONS
+                        </p>
+
+                        <h2>
+                            Explore Rwanda's
+                            <span>wild side.</span>
+                        </h2>
+
+                        <p class="section-intro">
+                            Discover remarkable landscapes, wildlife and
+                            unforgettable experiences across Rwanda.
+                        </p>
+                    </div>
+
+                    <a href="#" class="view-all">
+                        View all destinations →
+                    </a>
+
+                </div>
+
+
+                <!-- DESTINATION CARDS -->
+                <div class="parks-grid">
+
+
+        <!---------NYUNGWE-->
+                    <article class="park-card">
+
+                        <div class="park-image">
+
+                            <img src="nyungwe overview.jpg"
+                                alt="Dense green forest representing Nyungwe National Park">
+
+                            <div class="image-overlay"></div>
+
+                            <span class="park-tag">
+                                RAINFOREST
+                            </span>
+
+                            <span class="park-number">
+                                01
+                            </span>
+
+                        </div>
+
+
+                        <div class="park-content">
+
+                            <p class="park-location">
+                                📍 Southwestern Rwanda
+                            </p>
+
+                            <h3>
+                                Nyungwe National Park
+                            </h3>
+
+                            <p class="park-description">
+                                Explore one of Africa's oldest rainforests,
+                                home to chimpanzees, rare birds and the
+                                spectacular canopy walkway.
+                            </p>
+
+
+                            <div class="park-features">
+
+                                <span>
+                                    🌿 Rainforest
+                                </span>
+
+                                <span>
+                                    🐒 Wildlife
+                                </span>
+
+                                <span>
+                                    🌉 Canopy Walk
+                                </span>
+
+                            </div>
+
+                            <a href="pages/nyungwe.html" class="card-link">
+                                Explore destination
+                                <span>→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+
+
+                <!------AKAGERA----->
+
+                    <article class="park-card">
+
+                        <div class="park-image">
+
+                            <img src="akagera.jpg"
+                                alt="Wildlife landscape representing Akagera National Park">
+
+                            <div class="image-overlay"></div>
+
+                            <span class="park-tag">
+                                SAVANNAH
+                            </span>
+
+                            <span class="park-number">
+                                02
+                            </span>
+
+                        </div>
+
+
+                        <div class="park-content">
+
+                            <p class="park-location">
+                                📍 Eastern Rwanda
+                            </p>
+
+                            <h3>
+                                Akagera National Park
+                            </h3>
+
+                            <p class="park-description">
+                                Experience Rwanda's savannah landscapes,
+                                beautiful lakes and unforgettable wildlife
+                                safari adventures.
+                            </p>
+
+
+                            <div class="park-features">
+
+                                <span>
+                                    🦁 Safari
+                                </span>
+
+                                <span>
+                                    🐘 Wildlife
+                                </span>
+
+                                <span>
+                                    🛶 Lakes
+                                </span>
+
+                            </div>
+
+                            <a href="pages/akagera.html" class="card-link">
+                                Explore destination
+                                <span>→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+<!----------------VOLCANOES----------->
+                    <article class="park-card">
+
+                        <div class="park-image">
+
+                            <img src="volcano national park overview.jpg"
+                                alt="Mountain landscape representing Volcanoes National Park">
+
+                            <div class="image-overlay"></div>
+
+                            <span class="park-tag">
+                                MOUNTAINS
+                            </span>
+
+                            <span class="park-number">
+                                03
+                            </span>
+
+                        </div>
+
+
+                        <div class="park-content">
+
+                            <p class="park-location">
+                                📍 Northern Rwanda
+                            </p>
+
+                            <h3>
+                                Volcanoes National Park
+                            </h3>
+
+                            <p class="park-description">
+                                Journey into Rwanda's volcanic mountains
+                                and discover one of the world's most remarkable
+                                wildlife experiences.
+                            </p>
+
+
+                            <div class="park-features">
+
+                                <span>
+                                    🦍 Gorillas
+                                </span>
+
+                                <span>
+                                    ⛰️ Mountains
+                                </span>
+
+                                <span>
+                                    🥾 Hiking
+                                </span>
+
+                            </div>
+
+
+                            <a href="pages/volcanoes.html" class="card-link">
+                                Explore destination
+                                <span>→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--------------------WHY EXPLORE RWANDA----------------------->
+        <section class="why-explore" id="why-explore">
+
+            <div class="section-container">
+
+                <div class="why-explore-heading">
+
+                    <p class="section-label">
+                        WHY GREENSPACE RWANDA
+                    </p>
+
+                    <h2>
+                        More than a destination.
+                        <span>It's an experience.</span>
+                    </h2>
+
+                    <p>
+                        Discover Rwanda through its landscapes, wildlife
+                        and communities while learning how responsible
+                        tourism can help protect the places we love.
+                    </p>
+
+                </div>
+
+
+                <div class="why-explore-grid">
+
+
+                    <!-- Biodiversity -->
+                    <article class="why-card">
+
+                        <div class="why-icon">
+                            🌿
+                        </div>
+
+                        <h3>
+                            Remarkable Biodiversity
+                        </h3>
+
+                        <p>
+                            Explore rainforests, savannahs, wetlands and
+                            mountain ecosystems that support remarkable
+                            plant and animal diversity.
+                        </p>
+
+                        <a href="#parks">
+                            Explore nature →
+                        </a>
+
+                    </article>
+
+
+                    <!-- Wildlife -->
+                    <article class="why-card">
+
+                        <div class="why-icon">
+                            🐒
+                        </div>
+
+                        <h3>
+                            Wildlife Experiences
+                        </h3>
+
+                        <p>
+                            Discover unforgettable encounters with
+                            Rwanda's wildlife through carefully planned
+                            and responsible experiences.
+                        </p>
+
+                        <a href="#parks">
+                            Discover wildlife →
+                        </a>
+
+                    </article>
+
+
+                    <!-- Responsible Tourism -->
+                    <article class="why-card">
+
+                        <div class="why-icon">
+                            🌍
+                        </div>
+
+                        <h3>
+                            Responsible Tourism
+                        </h3>
+
+                        <p>
+                            Travel with purpose by supporting conservation,
+                            respecting wildlife and helping local communities
+                            benefit from tourism.
+                        </p>
+
+                        <a href="#conservation">
+                            Travel responsibly →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!--
+             CONSERVATION
+         -->
+        <section class="conservation" id="conservation">
+
+            <div class="section-container">
+
+                <p class="section-label">
+                    CONSERVATION
+                </p>
+
+                <h2>
+                    Tourism can help
+                    <span>protect nature.</span>
+                </h2>
+
+                <p>
+                    GreenSpace Rwanda promotes responsible tourism that
+                    connects visitors with nature while encouraging
+                    conservation and community participation.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAP PLACEHOLDER-->
+        <!--INTERACTIVE MAP------------>
+        <section class="map-section" id="map">
+
+            <div class="section-container">
+
+                <div class="map-heading">
+
+                    <p class="section-label">
+                        EXPLORE THE MAP
+                    </p>
+
+                    <h2>
+                        Find Rwanda's
+                        <span>natural destinations.</span>
+                    </h2>
+
+                    <p>
+                        Explore some of Rwanda's most remarkable
+                        protected areas and discover what makes each
+                        destination unique.
+                    </p>
+
+                </div>
+
+
+                <div class="map-wrapper">
+
+                    <div id="rwanda-map" aria-label="Interactive map of Rwanda"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--ECO-TOUR BOOKING -->
+        <section class="booking" id="booking">
+
+            <div class="section-container booking-container">
+
+                <div class="booking-intro">
+
+                    <p class="section-label">
+                        PLAN YOUR EXPERIENCE
+                    </p>
+
+                    <h2>
+                        Ready to explore
+                        <span>Rwanda?</span>
+                    </h2>
+
+                    <p>
+                        Tell us what kind of experience you are looking for
+                        and we'll help you plan your eco-tour.
+                    </p>
+
+                </div>
+
+
+                <form class="booking-form" id="booking-form">
+
+                    <!-- Full name -->
+                    <div class="form-group">
+
+                        <label for="full-name">
+                            Full Name
+                        </label>
+
+                        <input type="text" id="full-name" name="fullName" placeholder="Enter your full name"
+                            autocomplete="name" required>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email"
+                            required>
+
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input type="tel" id="phone" name="phone" placeholder="+250 7XX XXX XXX" autocomplete="tel"
+                            required>
+
+                    </div>
+
+
+                    <!-- Destination -->
+                    <div class="form-group">
+
+                        <label for="destination">
+                            Choose Destination
+                        </label>
+
+                        <select id="destination" name="destination" required>
+
+                            <option value="">
+                                Select a destination
+                            </option>
+
+                            <option value="nyungwe">
+                                Nyungwe National Park
+                            </option>
+
+                            <option value="akagera">
+                                Akagera National Park
+                            </option>
+
+                            <option value="volcanoes">
+                                Volcanoes National Park
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Experience -->
+                    <div class="form-group">
+
+                        <label for="experience">
+                            Choose Experience
+                        </label>
+
+                        <select id="experience" name="experience" required>
+
+                            <option value="">
+                                Select an experience
+                            </option>
+
+                            <option value="canopy-walk">
+                                Canopy Walk
+                            </option>
+
+                            <option value="chimpanzee-trekking">
+                                Chimpanzee Trekking
+                            </option>
+
+                            <option value="game-drive">
+                                Game Drive
+                            </option>
+
+                            <option value="boat-trip">
+                                Lake Ihema Boat Trip
+                            </option>
+
+                            <option value="gorilla-tracking">
+                                Gorilla Tracking
+                            </option>
+
+                            <option value="golden-monkey">
+                                Golden Monkey Tracking
+                            </option>
+
+                            <option value="hiking">
+                                Mountain Hiking
+                            </option>
+
+                            <option value="bird-watching">
+                                Bird Watching
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Date -->
+                    <div class="form-group">
+
+                        <label for="visit-date">
+                            Preferred Date
+                        </label>
+
+                        <input type="date" id="visit-date" name="visitDate" required>
+
+                    </div>
+
+
+                    <!-- Visitors -->
+                    <div class="form-group">
+
+                        <label for="visitors">
+                            Number of Visitors
+                        </label>
+
+                        <input type="number" id="visitors" name="visitors" min="1" max="50" value="1" required>
+
+                    </div>
+
+
+                    <!-- Message -->
+                    <div class="form-group form-full">
+
+                        <label for="message">
+                            Additional Request
+                        </label>
+
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Tell us anything we should know about your trip..."></textarea>
+
+                    </div>
+
+
+                    <!-- Submit -->
+                    <div class="form-submit form-full">
+
+                        <button type="submit" class="primary-button">
+                            Send Booking Request
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+
+                    <!-- Success message -->
+                    <p class="form-message form-full" id="form-message" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!---  FOOTER -->
+    <footer class="site-footer" id="about">
+
+        <div class="section-container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🌱</span>
+                        <span class="logo-text">GreenSpace</span>
+                        <span class="logo-country">Rwanda</span>
+                    </a>
+
+                    <p>
+                        Discover Rwanda. Experience nature.
+                        Protect our future.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3>Explore</h3>
+
+                    <a href="#parks">National Parks</a>
+                    <a href="#explore">Green Spaces</a>
+                    <a href="#map">Map</a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3>Learn</h3>
+
+                    <a href="#conservation">Conservation</a>
+                    <a href="#about">About Us</a>
+                    <a href="#">Responsible Tourism</a>
+
+                </div>
+
+            </div>
+            <!--------SOCIAL MEDIA ---------->
+
+            <div class="footer-social">
+
+                <div class="footer-social-text">
+
+                    <p class="section-label">
+                        STAY CONNECTED
+                    </p>
+
+                    <h3>
+                        Follow GreenSpace Rwanda
+                    </h3>
+
+                    <p>
+                        Discover new destinations, wildlife stories,
+                        conservation updates and eco-tour experiences.
+                    </p>
+
+                </div>
+
+
+                <div class="social-links">
+
+                    <!-- Facebook -->
+
+                    <a href="https://www.facebook.com/" class="social-link facebook" target="_blank"
+                        rel="noopener noreferrer" aria-label="GreenSpace Rwanda on Facebook">
+                        <span>f</span>
+                        Facebook
+                    </a>
+
+
+                    <!-- Instagram -->
+
+                    <a href="https://www.instagram.com/dieudone_ishimwe/" class="social-link instagram" target="_blank"
+                        rel="noopener noreferrer" aria-label="GreenSpace Rwanda on Instagram">
+                        <span>◎</span>
+                        Instagram
+                    </a>
+
+
+                    <!-- WhatsApp -->
+
+                    <a href="https://wa.me/250791721595" class="social-link whatsapp" target="_blank"
+                        rel="noopener noreferrer" aria-label="Chat with GreenSpace Rwanda on WhatsApp">
+                        <span>◉</span>
+                        WhatsApp
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 GreenSpace Rwanda. All rights reserved.
+                </p>
+
+                <div class="footer-bottom-right">
+
+                    <p>
+                        Built with 🌱 for Rwanda's natural heritage.
+                    </p>
+
+                    <a href="/admin/login.html" class="admin-link">
+                        🔐 Admin Portal
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Explore Nyungwe National Park, Rwanda's ancient rainforest, wildlife and canopy walkway."
+    >
+
+    <title>Nyungwe National Park | GreenSpace Rwanda</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/park-details.css">
+
+
+    <style>
+
+        /*
+           NYUNGWE REAL PHOTO GALLERY
+         */
+
+        .nyungwe-media {
+            padding: 90px 0;
+
+            background: #f6f8f3;
+        }
+
+
+        .nyungwe-media-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(12, 1fr);
+
+            gap: 18px;
+
+            margin-top: 30px;
+        }
+
+
+        .nyungwe-media-card {
+            position: relative;
+
+            overflow: hidden;
+
+            min-height: 260px;
+
+            border-radius: 18px;
+
+            background: #dfe7dc;
+
+            box-shadow:
+                0 12px 30px
+                rgba(20, 60, 35, 0.08);
+        }
+
+
+        .nyungwe-media-card.large {
+            grid-column: span 7;
+
+            min-height: 380px;
+        }
+
+
+        .nyungwe-media-card.small {
+            grid-column: span 5;
+        }
+
+
+        .nyungwe-media-card img {
+            width: 100%;
+
+            height: 100%;
+
+            min-height: 260px;
+
+            display: block;
+
+            object-fit: cover;
+
+            transition:
+                transform 0.5s ease;
+        }
+
+
+        .nyungwe-media-card:hover img {
+            transform: scale(1.04);
+        }
+
+
+        .nyungwe-media-caption {
+            position: absolute;
+
+            left: 16px;
+            right: 16px;
+            bottom: 16px;
+
+            padding: 12px 14px;
+
+            border-radius: 12px;
+
+            background:
+                rgba(10, 35, 22, 0.72);
+
+            color: #ffffff;
+
+            backdrop-filter:
+                blur(6px);
+        }
+
+
+        .nyungwe-media-caption strong {
+            display: block;
+
+            margin-bottom: 4px;
+
+            font-size: 0.95rem;
+        }
+
+
+        .nyungwe-media-caption span {
+            font-size: 0.75rem;
+
+            opacity: 0.9;
+        }
+
+
+        /*
+           EXPERIENCE PHOTOS
+         */
+
+        .experience-grid {
+            align-items: stretch;
+        }
+
+
+        .experience-card {
+            overflow: hidden;
+        }
+
+
+        .experience-image {
+            width: 100%;
+
+            margin: 0 0 18px;
+
+            border-radius: 14px;
+
+            overflow: hidden;
+
+            background: #eef4ef;
+        }
+
+
+        .experience-image img {
+            display: block;
+
+            width: 100%;
+
+            aspect-ratio: 16 / 10;
+
+            object-fit: cover;
+
+            transition:
+                transform 0.45s ease;
+        }
+
+
+        .experience-card:hover
+        .experience-image img {
+            transform: scale(1.03);
+        }
+
+
+        /*
+           RESPONSIVE
+         */
+
+        @media (max-width: 800px) {
+
+            .nyungwe-media-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .nyungwe-media-card.large,
+            .nyungwe-media-card.small {
+                grid-column: auto;
+
+                min-height: 300px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!--
+         NAVIGATION
+     -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a
+                href="../index.html"
+                class="logo"
+            >
+
+                <span class="logo-icon">
+                    🌱
+                </span>
+
+                <span class="logo-text">
+                    GreenSpace
+                </span>
+
+                <span class="logo-country">
+                    Rwanda
+                </span>
+
+            </a>
+
+
+            <ul class="nav-links">
+
+                <li>
+
+                    <a href="../index.html">
+                        Home
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="../index.html#explore">
+                        Explore
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a
+                        href="../index.html#parks"
+                        class="active"
+                    >
+                        Parks
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="../index.html#conservation">
+                        Conservation
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="../index.html#about">
+                        About
+                    </a>
+
+                </li>
+
+            </ul>
+
+
+            <a
+                href="../index.html#booking"
+                class="nav-button"
+            >
+                Book an Eco-Tour
+            </a>
+
+
+            <button
+                class="menu-button"
+                aria-label="Open navigation menu"
+            >
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+
+    <!--
+         MAIN CONTENT
+    -->
+
+    <main>
+
+
+        <!--
+             PARK HERO
+         -->
+
+        <section
+            class="park-hero"
+            style="
+                background-image:
+                url('../nyungwe overview.jpg');
+            "
+        >
+
+            <div class="park-hero-overlay"></div>
+
+
+            <div class="park-hero-content">
+
+                <a
+                    href="../index.html#parks"
+                    class="back-link"
+                >
+                    ← Back to destinations
+                </a>
+
+
+                <p class="park-hero-label">
+                    RAINFOREST • SOUTHWESTERN RWANDA
+                </p>
+
+
+                <h1>
+
+                    Nyungwe
+
+                    <span>
+                        National Park
+                    </span>
+
+                </h1>
+
+
+                <p class="park-hero-description">
+
+                    Step into one of Africa's oldest
+                    rainforests and discover a world of
+                    extraordinary biodiversity, ancient trees,
+                    rare birds and remarkable primates.
+
+                </p>
+
+
+                <div class="park-hero-actions">
+
+                    <a
+                        href="../index.html#booking"
+                        class="primary-button"
+                    >
+                        Plan Your Visit
+                    </a>
+
+
+                    <a
+                        href="#overview"
+                        class="secondary-button"
+                    >
+                        Discover Nyungwe
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ========================================
+             QUICK FACTS
+        ========================================= -->
+
+        <section class="park-facts">
+
+            <div class="section-container">
+
+                <div class="facts-grid">
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🌿
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Rainforest
+                            </strong>
+
+                            <p>
+                                Ancient montane forest
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🐒
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Wildlife
+                            </strong>
+
+                            <p>
+                                Primates and forest species
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🐦
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Birdlife
+                            </strong>
+
+                            <p>
+                                Exceptional forest bird diversity
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🌉
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Canopy Walk
+                            </strong>
+
+                            <p>
+                                Experience the forest from above
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             OVERVIEW
+        -->
+
+        <section
+            class="park-overview"
+            id="overview"
+        >
+
+            <div
+                class="section-container overview-grid"
+            >
+
+
+                <div class="overview-text">
+
+                    <p class="section-label">
+                        ABOUT THE DESTINATION
+                    </p>
+
+
+                    <h2>
+
+                        A forest full of
+
+                        <span>
+                            life.
+                        </span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Nyungwe National Park is one of Rwanda's
+                        most important natural landscapes. Its
+                        high-altitude rainforest provides habitat
+                        for a remarkable diversity of plants,
+                        birds and primates.
+
+                    </p>
+
+
+                    <p>
+
+                        Visitors can experience the forest through
+                        guided hiking trails, wildlife experiences
+                        and the famous canopy walkway suspended
+                        above the forest.
+
+                    </p>
+
+
+                    <a
+                        href="../index.html#booking"
+                        class="text-button"
+                    >
+                        Plan your eco-tour →
+                    </a>
+
+                </div>
+
+
+                <div class="overview-highlight">
+
+                    <div class="highlight-number">
+                        01
+                    </div>
+
+
+                    <h3>
+
+                        Experience nature
+                        from a new perspective.
+
+                    </h3>
+
+
+                    <p>
+
+                        Walk among the treetops, listen to
+                        forest birds and discover the unique
+                        ecosystems of Rwanda's rainforest.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             REAL NYUNGWE PHOTOS           -->
+
+        <section class="nyungwe-media">
+
+            <div class="section-container">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="section-label">
+                            SEE NYUNGWE
+                        </p>
+
+
+                        <h2>
+
+                            The rainforest,
+                            <span>
+                                for real.
+                            </span>
+
+                        </h2>
+
+
+                        <p class="section-intro">
+
+                            Explore real photographs from
+                            Nyungwe's forest, canopy experience
+                            and waterfalls.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="nyungwe-media-grid">
+
+
+                    <!-- Nyungwe overview -->
+
+                    <article
+                        class="
+                            nyungwe-media-card
+                            large
+                        "
+                    >
+
+                        <img
+                            src="../nyungwe overview.jpg"
+                            alt="
+                                Aerial and landscape view
+                                of Nyungwe National Park
+                            "
+                            loading="lazy"
+                        >
+
+
+                        <div class="nyungwe-media-caption">
+
+                            <strong>
+                                Nyungwe National Park
+                            </strong>
+
+                            <span>
+                                Rainforest landscape
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- Canopy experience -->
+
+                    <article
+                        class="
+                            nyungwe-media-card
+                            small
+                        "
+                    >
+
+                        <img
+                            src="../nyungwe canopy experience.jpg"
+                            alt="
+                                Canopy experience
+                                in Nyungwe National Park
+                            "
+                            loading="lazy"
+                        >
+
+
+                        <div class="nyungwe-media-caption">
+
+                            <strong>
+                                Canopy Experience
+                            </strong>
+
+                            <span>
+                                Above the rainforest
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- Canopy walkway -->
+
+                    <article
+                        class="
+                            nyungwe-media-card
+                            small
+                        "
+                    >
+
+                        <img
+                            src="../nyungwe canopy work rwanda.jpg"
+                            alt="
+                                Canopy walkway
+                                in Nyungwe, Rwanda
+                            "
+                            loading="lazy"
+                        >
+
+
+                        <div class="nyungwe-media-caption">
+
+                            <strong>
+                                Canopy Walk
+                            </strong>
+
+                            <span>
+                                Forest from above
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- Waterfall -->
+
+                    <article
+                        class="
+                            nyungwe-media-card
+                            large
+                        "
+                    >
+
+                        <img
+                            src="../nyungwe water fall.jpg"
+                            alt="
+                                Waterfall in the
+                                Nyungwe landscape
+                            "
+                            loading="lazy"
+                        >
+
+
+                        <div class="nyungwe-media-caption">
+
+                            <strong>
+                                Nyungwe Waterfall
+                            </strong>
+
+                            <span>
+                                Forest and freshwater landscape
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- Forest -->
+
+                    <article
+                        class="
+                            nyungwe-media-card
+                            small
+                        "
+                    >
+
+                        <img
+                            src="../nyungwe.jpg"
+                            alt="
+                                Nyungwe rainforest
+                                in Rwanda
+                            "
+                            loading="lazy"
+                        >
+
+
+                        <div class="nyungwe-media-caption">
+
+                            <strong>
+                                Nyungwe Forest
+                            </strong>
+
+                            <span>
+                                Ancient montane rainforest
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+     <!--
+     EXPERIENCES
+ -->
+
+<section class="experiences">
+
+    <div class="section-container">
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="section-label">
+                    THINGS TO DO
+                </p>
+
+                <h2>
+                    Experiences in
+                    <span>Nyungwe.</span>
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div class="experience-grid">
+
+
+
+
+
+            <!--
+                 CHIMPANZEE TREKKING
+             -->
+
+            <article class="experience-card">
+
+                <div class="experience-image">
+
+                    <img
+                        src="../Nyungwe-Forest-National-Park- chimpanze trekking.jpg"
+                        alt="Chimpanzee trekking experience in Nyungwe National Park"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <h3>
+                    Chimpanzee Trekking
+                </h3>
+
+                <p>
+                    Explore the forest while learning
+                    about its fascinating primates.
+                </p>
+
+            </article>
+
+
+
+            <!--
+                 FOREST HIKING
+             -->
+
+            <article class="experience-card">
+
+                <div class="experience-image">
+
+                    <img
+                        src="../waterfall hike experience.jpg"
+                        alt="Waterfall hiking experience in Nyungwe National Park"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <h3>
+                    Forest Hiking
+                </h3>
+
+                <p>
+                    Follow forest trails through
+                    beautiful montane landscapes.
+                </p>
+
+            </article>
+
+
+
+            <!--
+                 BIRD WATCHING
+            -->
+
+            <article class="experience-card">
+
+                <div class="experience-image">
+
+                    <img
+                        src="../nyungwe bird watching experience.jpg"
+                        alt="Bird watching experience in Nyungwe National Park"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <h3>
+                    Bird Watching
+                </h3>
+
+                <p>
+                    Discover remarkable forest birds
+                    and Albertine Rift species.
+                </p>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!--
+             RESPONSIBLE TOURISM
+         -->
+
+        <section class="responsible-tourism">
+
+            <div class="section-container">
+
+                <div class="responsible-content">
+
+                    <p class="section-label">
+                        TRAVEL RESPONSIBLY
+                    </p>
+
+
+                    <h2>
+
+                        Protect the place
+
+                        <span>
+                            you visit.
+                        </span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Responsible tourism helps protect
+                        ecosystems while supporting communities
+                        and creating meaningful experiences
+                        for visitors.
+
+                    </p>
+
+
+                    <div class="responsible-list">
+
+                        <div>
+                            ✓ Stay on designated trails
+                        </div>
+
+                        <div>
+                            ✓ Respect wildlife
+                        </div>
+
+                        <div>
+                            ✓ Avoid littering
+                        </div>
+
+                        <div>
+                            ✓ Follow park guidelines
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ========================================
+             CALL TO ACTION
+        ========================================= -->
+
+        <section class="park-cta">
+
+            <div class="section-container">
+
+                <p class="section-label">
+                    YOUR NEXT ADVENTURE
+                </p>
+
+
+                <h2>
+
+                    Ready to explore
+
+                    <span>
+                        Nyungwe?
+                    </span>
+
+                </h2>
+
+
+                <p>
+
+                    Start planning an unforgettable connection
+                    with Rwanda's rainforest.
+
+                </p>
+
+
+                <a
+                    href="../index.html#booking"
+                    class="primary-button"
+                >
+                    Plan Your Visit
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!--
+         FOOTER
+     -->
+
+    <footer class="site-footer">
+
+        <div class="section-container">
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 GreenSpace Rwanda.
+                    All rights reserved.
+                </p>
+
+
+                <p>
+                    Built with 🌱 for Rwanda's
+                    natural heritage.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>

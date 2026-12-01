@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Explore Akagera National Park, Rwanda's savannah safari destination."
+    >
+
+    <title>
+        Akagera National Park | GreenSpace Rwanda
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/park-details.css"
+    >
+
+
+    <style>
+
+        /*
+           AKAGERA MEDIA
+         */
+
+        .akagera-media {
+            padding: 90px 0;
+
+            background: #f6f8f3;
+        }
+
+
+        .akagera-hero {
+            background-image: url('../akagera.jpg');
+        }
+
+
+        .akagera-media-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(12, 1fr);
+
+            gap: 18px;
+
+            margin-top: 30px;
+        }
+
+
+        .akagera-media-card {
+            position: relative;
+
+            overflow: hidden;
+
+            min-height: 280px;
+
+            border-radius: 18px;
+
+            background: #dfe7dc;
+
+            box-shadow:
+                0 12px 30px
+                rgba(20, 60, 35, 0.08);
+        }
+
+
+        .akagera-media-card.large {
+            grid-column: span 7;
+
+            min-height: 380px;
+        }
+
+
+        .akagera-media-card.small {
+            grid-column: span 5;
+        }
+
+
+        .akagera-media-card img,
+        .akagera-media-card video {
+            display: block;
+
+            width: 100%;
+
+            height: 100%;
+
+            min-height: 280px;
+
+            object-fit: cover;
+        }
+
+
+        .akagera-media-caption {
+            position: absolute;
+
+            left: 16px;
+            right: 16px;
+            bottom: 16px;
+
+            padding: 13px 15px;
+
+            border-radius: 12px;
+
+            color: #ffffff;
+
+            background:
+                rgba(10, 35, 22, 0.72);
+
+            backdrop-filter:
+                blur(6px);
+        }
+
+
+        .akagera-media-caption strong {
+            display: block;
+
+            margin-bottom: 4px;
+
+            font-size: 0.95rem;
+        }
+
+
+        .akagera-media-caption span {
+            font-size: 0.75rem;
+
+            opacity: 0.9;
+        }
+
+
+        /*
+           EXPERIENCE IMAGES
+         */
+
+        .experience-card {
+            overflow: hidden;
+        }
+
+
+        .experience-image {
+            width: 100%;
+
+            margin-bottom: 18px;
+
+            overflow: hidden;
+
+            border-radius: 14px;
+
+            background: #eef4ef;
+        }
+
+
+        .experience-image img {
+            display: block;
+
+            width: 100%;
+
+            aspect-ratio: 16 / 10;
+
+            object-fit: cover;
+
+            transition:
+                transform 0.45s ease;
+        }
+
+
+        .experience-image video {
+            display: block;
+
+            width: 100%;
+
+            aspect-ratio: 16 / 10;
+
+            object-fit: cover;
+        }
+
+
+        .experience-card:hover
+        .experience-image img {
+            transform: scale(1.03);
+        }
+
+
+        /* ========================================
+           RESPONSIVE
+        ======================================== */
+
+        @media (max-width: 800px) {
+
+            .akagera-media-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .akagera-media-card.large,
+            .akagera-media-card.small {
+                grid-column: auto;
+
+                min-height: 300px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!--
+         NAVIGATION
+     -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a
+                href="../index.html"
+                class="logo"
+            >
+
+                <span class="logo-icon">
+                    🌱
+                </span>
+
+                <span class="logo-text">
+                    GreenSpace
+                </span>
+
+                <span class="logo-country">
+                    Rwanda
+                </span>
+
+            </a>
+
+
+            <ul class="nav-links">
+
+                <li>
+
+                    <a href="../index.html">
+                        Home
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="../index.html#explore">
+                        Explore
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a
+                        href="../index.html#parks"
+                        class="active"
+                    >
+                        Parks
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="../index.html#conservation">
+                        Conservation
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="../index.html#about">
+                        About
+                    </a>
+
+                </li>
+
+            </ul>
+
+
+            <a
+                href="../index.html#booking"
+                class="nav-button"
+            >
+                Book an Eco-Tour
+            </a>
+
+
+            <button
+                class="menu-button"
+                aria-label="Open navigation menu"
+            >
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+
+    <!--
+         MAIN CONTENT
+     -->
+
+    <main>
+
+
+        <!--
+             HERO
+         -->
+
+        <section
+            class="park-hero akagera-hero"
+        >
+
+            <div class="park-hero-overlay"></div>
+
+
+            <div class="park-hero-content">
+
+                <a
+                    href="../index.html#parks"
+                    class="back-link"
+                >
+                    ← Back to destinations
+                </a>
+
+
+                <p class="park-hero-label">
+                    SAVANNAH • EASTERN RWANDA
+                </p>
+
+
+                <h1>
+
+                    Akagera
+
+                    <span>
+                        National Park
+                    </span>
+
+                </h1>
+
+
+                <p class="park-hero-description">
+
+                    Discover Rwanda's savannah landscapes,
+                    wetlands and lakes through unforgettable
+                    wildlife and safari experiences.
+
+                </p>
+
+
+                <div class="park-hero-actions">
+
+                    <a
+                        href="../index.html#booking"
+                        class="primary-button"
+                    >
+                        Plan Your Visit
+                    </a>
+
+
+                    <a
+                        href="#overview"
+                        class="secondary-button"
+                    >
+                        Discover Akagera
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             QUICK FACTS
+           = -->
+
+        <section class="park-facts">
+
+            <div class="section-container">
+
+                <div class="facts-grid">
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🦁
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Safari
+                            </strong>
+
+                            <p>
+                                Explore Rwanda's savannah
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🐘
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Wildlife
+                            </strong>
+
+                            <p>
+                                Big Five safari destination
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🐦
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Birdlife
+                            </strong>
+
+                            <p>
+                                Diverse wetland birdlife
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="fact">
+
+                        <span class="fact-icon">
+                            🛶
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Lake Ihema
+                            </strong>
+
+                            <p>
+                                Boat safari experience
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             OVERVIEw -->
+
+        <section
+            class="park-overview"
+            id="overview"
+        >
+
+            <div
+                class="section-container overview-grid"
+            >
+
+
+                <div class="overview-text">
+
+                    <p class="section-label">
+                        ABOUT THE DESTINATION
+                    </p>
+
+
+                    <h2>
+
+                        Where the
+
+                        <span>
+                            wild comes alive.
+                        </span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Akagera National Park lies in eastern
+                        Rwanda and is shaped by a remarkable
+                        combination of savannah, woodland,
+                        wetlands and lakes.
+
+                    </p>
+
+
+                    <p>
+
+                        The park offers opportunities to see
+                        wildlife such as elephants, buffalo,
+                        giraffes, zebras and other species,
+                        while its wetlands provide important
+                        habitats for birds and aquatic wildlife.
+
+                    </p>
+
+
+                    <a
+                        href="../index.html#booking"
+                        class="text-button"
+                    >
+                        Plan your safari →
+                    </a>
+
+                </div>
+
+
+                <div class="overview-highlight">
+
+                    <div class="highlight-number">
+                        01
+                    </div>
+
+
+                    <h3>
+
+                        Discover Rwanda's
+                        safari landscape.
+
+                    </h3>
+
+
+                    <p>
+
+                        From open savannahs to peaceful lakes,
+                        Akagera offers a different side of
+                        Rwanda's natural heritage.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             REAL AKAGERA MEDIA
+    -->
+
+        <section class="akagera-media">
+
+            <div class="section-container">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="section-label">
+                            SEE AKAGERA
+                        </p>
+
+
+                        <h2>
+
+                            The savannah,
+
+                            <span>
+                                for real.
+                            </span>
+
+                        </h2>
+
+
+                        <p class="section-intro">
+
+                            Explore real Akagera wildlife,
+                            landscapes and safari moments.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="akagera-media-grid">
+
+
+                    <!-- BIG FIVE -->
+
+                    <article
+                        class="
+                            akagera-media-card
+                            large
+                        "
+                    >
+
+                        <img
+                            src="../akagera big 5.jpg"
+                            alt="Wildlife in Akagera National Park"
+                            loading="lazy"
+                        >
+
+
+                        <div class="akagera-media-caption">
+
+                            <strong>
+                                Akagera Wildlife
+                            </strong>
+
+                            <span>
+                                Safari and Big Five landscape
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- GIRAFFE -->
+
+                    <article
+                        class="
+                            akagera-media-card
+                            small
+                        "
+                    >
+
+                        <img
+                            src="../akagera giraffe.jpg"
+                            alt="Giraffe in Akagera National Park"
+                            loading="lazy"
+                        >
+
+
+                        <div class="akagera-media-caption">
+
+                            <strong>
+                                Akagera Wildlife
+                            </strong>
+
+                            <span>
+                                Giraffe in the savannah
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- SAFARI VIDEO -->
+
+                    <article
+                        class="
+                            akagera-media-card
+                            large
+                        "
+                    >
+
+                        <video
+                            controls
+                            preload="metadata"
+                        >
+
+                            <source
+                                src="../akagera safari.mp4"
+                                type="video/mp4"
+                            >
+
+                            Your browser does not support
+                            the video element.
+
+                        </video>
+
+
+                        <div class="akagera-media-caption">
+
+                            <strong>
+                                Akagera Safari
+                            </strong>
+
+                            <span>
+                                Experience the park in motion
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             EXPERIENCES
+       -->
+
+        <section class="experiences">
+
+            <div class="section-container">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="section-label">
+                            THINGS TO DO
+                        </p>
+
+
+                        <h2>
+
+                            Experiences in
+
+                            <span>
+                                Akagera.
+                            </span>
+
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="experience-grid">
+
+
+                    <!-- GAME DRIVE -->
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+
+                            <img
+                                src="../akagera big 5.jpg"
+                                alt="Game drive wildlife experience in Akagera National Park"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+
+                        <h3>
+                            Game Drive
+                        </h3>
+
+
+                        <p>
+
+                            Explore the park's savannah
+                            landscapes in search of wildlife.
+
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- LAKE IHEMA -->
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+
+                            <img
+                                src="../akagera.jpg"
+                                alt="Akagera National Park landscape"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+
+                        <h3>
+                            Lake Ihema Boat Trip
+                        </h3>
+
+
+                        <p>
+
+                            Experience the lake and look
+                            for hippos, crocodiles and birds.
+
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- BIRD WATCHING -->
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+
+                            <img
+                                src="../akagera.jpg"
+                                alt="Wetland and landscape in Akagera National Park"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+
+                        <h3>
+                            Bird Watching
+                        </h3>
+
+
+                        <p>
+
+                            Discover diverse birdlife across
+                            wetlands, lakes and savannah.
+
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- NIGHT EXPERIENCE -->
+
+                    <article class="experience-card">
+
+                        <div class="experience-image">
+
+                            <video
+                                controls
+                                preload="metadata"
+                            >
+
+                                <source
+                                    src="../akagera safari.mp4"
+                                    type="video/mp4"
+                                >
+
+                                Your browser does not support
+                                the video element.
+
+                            </video>
+
+                        </div>
+
+
+                        <h3>
+                            Night Experience
+                        </h3>
+
+
+                        <p>
+
+                            Discover a different side of the
+                            park after sunset with a guided
+                            night-drive experience.
+
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             RESPONSIBLE TOURISM
+        -->
+
+        <section class="responsible-tourism">
+
+            <div class="section-container">
+
+                <div class="responsible-content">
+
+                    <p class="section-label">
+                        TRAVEL RESPONSIBLY
+                    </p>
+
+
+                    <h2>
+
+                        Enjoy the wild.
+
+                        <span>
+                            Protect it.
+                        </span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Responsible tourism helps protect
+                        wildlife and natural habitats while
+                        creating benefits for communities
+                        around protected areas.
+
+                    </p>
+
+
+                    <div class="responsible-list">
+
+                        <div>
+                            ✓ Respect wildlife
+                        </div>
+
+                        <div>
+                            ✓ Follow guide instructions
+                        </div>
+
+                        <div>
+                            ✓ Keep the park clean
+                        </div>
+
+                        <div>
+                            ✓ Stay on designated routes
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--
+             CTA
+         -->
+
+        <section class="park-cta">
+
+            <div class="section-container">
+
+                <p class="section-label">
+                    YOUR NEXT ADVENTURE
+                </p>
+
+
+                <h2>
+
+                    Ready for
+
+                    <span>
+                        Akagera?
+                    </span>
+
+                </h2>
+
+
+                <p>
+
+                    Experience the landscapes and wildlife
+                    of Rwanda's eastern savannah.
+
+                </p>
+
+
+                <a
+                    href="../index.html#booking"
+                    class="primary-button"
+                >
+                    Plan Your Safari
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!--
+         FOOTER
+    -->
+
+    <footer class="site-footer">
+
+        <div class="section-container">
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 GreenSpace Rwanda.
+                    All rights reserved.
+                </p>
+
+
+                <p>
+                    Built with 🌱 for Rwanda's
+                    natural heritage.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>

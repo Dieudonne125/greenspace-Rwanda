@@ -1,0 +1,555 @@
+/*
+   PARK DETAILS PAGE*/
+
+
+/*
+   PARK HERO
+*/
+
+.park-hero {
+
+    min-height: 85vh;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    background-image:
+        url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1800");
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+}
+
+
+.park-hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(90deg,
+            rgba(7, 35, 23, 0.9),
+            rgba(7, 35, 23, 0.3));
+}
+
+
+.park-hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: min(1180px, 90%);
+
+    margin: 0 auto;
+
+    padding-top: 100px;
+}
+
+
+.back-link {
+
+    display: inline-block;
+
+    margin-bottom: 35px;
+
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    transition:
+        transform 0.3s ease;
+}
+
+
+.back-link:hover {
+
+    transform: translateX(-5px);
+
+}
+
+
+.park-hero-label {
+
+    font-size: 0.75rem;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+
+.park-hero h1 {
+
+    max-width: 800px;
+
+    font-size: clamp(3rem,
+            7vw,
+            6rem);
+
+    line-height: 0.95;
+
+    margin-bottom: 30px;
+}
+
+
+.park-hero h1 span {
+
+    display: block;
+
+    color: #c6dfbd;
+}
+
+
+.park-hero-description {
+
+    max-width: 650px;
+
+    color:
+        rgba(255, 255, 255, 0.85);
+
+    font-size: 1.05rem;
+
+    margin-bottom: 35px;
+}
+
+
+.park-hero-actions {
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+
+/*
+   FACTS
+ */
+
+.park-facts {
+
+    padding: 35px 0;
+
+    background: white;
+
+    border-bottom:
+        1px solid #e8ece6;
+}
+
+
+.facts-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+.fact {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.fact-icon {
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        var(--light-green);
+
+    border-radius: 12px;
+
+    font-size: 1.3rem;
+}
+
+
+.fact strong {
+
+    display: block;
+
+    color: var(--dark-green);
+
+    font-size: 0.9rem;
+}
+
+
+.fact p {
+
+    color: var(--text-light);
+
+    font-size: 0.75rem;
+
+}
+
+
+/*
+   OVERVIEW
+ */
+
+.park-overview {
+
+    padding: 120px 0;
+
+    background:
+        var(--cream);
+}
+
+
+.overview-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1.2fr 0.8fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+
+.overview-text {
+
+    max-width: 650px;
+}
+
+
+.overview-text p {
+
+    color: var(--text-light);
+
+    margin-bottom: 20px;
+
+}
+
+
+.text-button {
+
+    display: inline-block;
+
+    margin-top: 10px;
+
+    color: var(--green);
+
+    font-weight: 800;
+}
+
+
+.overview-highlight {
+
+    padding: 45px;
+
+    background:
+        var(--dark-green);
+
+    color: white;
+
+    border-radius: 25px;
+}
+
+
+.highlight-number {
+
+    color: #b8d8af;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 30px;
+}
+
+
+.overview-highlight h3 {
+
+    font-size: 1.8rem;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+
+.overview-highlight p {
+
+    color:
+        rgba(255, 255, 255, 0.7);
+
+}
+
+
+/*
+   EXPERIENCES
+ */
+
+.experiences {
+
+    padding: 120px 0;
+
+    background: white;
+}
+
+
+.experience-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+.experience-card {
+
+    padding: 30px;
+
+    background:
+        var(--cream);
+
+    border-radius: 20px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.experience-card:hover {
+
+    transform:
+        translateY(-7px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+.experience-card>span {
+
+    display: block;
+
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+}
+
+
+.experience-card h3 {
+
+    color: var(--dark-green);
+
+    margin-bottom: 10px;
+}
+
+
+.experience-card p {
+
+    color: var(--text-light);
+
+    font-size: 0.85rem;
+}
+
+
+/*
+   RESPONSIBLE TOURISM
+ */
+
+.responsible-tourism {
+
+    padding: 120px 0;
+
+    background:
+        var(--light-green);
+}
+
+
+.responsible-content {
+
+    max-width: 750px;
+
+}
+
+
+.responsible-content>p {
+
+    color: var(--text-light);
+
+    margin-bottom: 25px;
+}
+
+
+.responsible-list {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+
+.responsible-list div {
+
+    padding: 15px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    color: var(--dark-green);
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+}
+
+
+/*
+   CTA
+*/
+
+.park-cta {
+
+    padding: 120px 0;
+
+    background:
+        var(--dark-green);
+
+    color: white;
+
+    text-align: center;
+}
+
+
+.park-cta .section-container {
+
+    max-width: 700px;
+}
+
+
+.park-cta h2 span {
+
+    color: #b8d8af;
+}
+
+
+.park-cta p {
+
+    color:
+        rgba(255, 255, 255, 0.7);
+
+    margin-bottom: 30px;
+}
+
+
+/*
+   RESPONSIVE        */
+
+@media (max-width: 900px) {
+
+    .facts-grid {
+
+        grid-template-columns:
+            1fr 1fr;
+
+    }
+
+
+    .overview-grid {
+
+        grid-template-columns:
+            1fr;
+
+        gap: 40px;
+
+    }
+
+
+    .experience-grid {
+
+        grid-template-columns:
+            1fr 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .park-hero {
+
+        min-height: 90vh;
+
+    }
+
+
+    .park-hero-actions {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    .facts-grid {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .experience-grid {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .responsible-list {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
